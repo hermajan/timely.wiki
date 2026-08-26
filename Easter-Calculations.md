@@ -1,6 +1,5 @@
-# 🐰 Easter Calculations
-
-Located in `src/time/easter/Easter.java`, the project provides classical mathematical algorithms to calculate the date of Easter Sunday.
+<i id="wiki-icon">🐰</i>
+<p id="wiki-perex">Provides classical mathematical algorithms to calculate the date of Easter Sunday.</p>
 
 ## 🧮 Algorithms Implemented
 
