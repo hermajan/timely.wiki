@@ -1,6 +1,4 @@
-# 📅 Date & Time Utilities
-
-This section covers core date, time and calendar conversion utilities implemented in PHP and Java.
+<p id="wiki-perex">Core date, time and calendar conversion utilities implemented in PHP and Java.</p>
 
 ## 🐘 PHP Time Helper (`Time.php`)
 Located in `src/time/Time.php`, provides basic time and date formatting functions:
