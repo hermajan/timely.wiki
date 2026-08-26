@@ -1,3 +1,4 @@
+<i id="wiki-icon">🗓️</i>
 <p id="wiki-perex">Core date, time and calendar conversion utilities implemented in PHP and Java.</p>
 
 ## 🐘 PHP Time Helper (`Time.php`)
