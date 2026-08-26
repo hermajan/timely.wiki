@@ -1,3 +1,4 @@
+<i id="wiki-icon">🇨🇿</i>
 <p id="wiki-perex">Calendar dataset and lookup utility for Czech name days (*jmeniny*), mapping every day of the year to traditional Czech names or holidays.</p>
 
 ## ☕ Java Implementation (`CzechNameDays.java`)
