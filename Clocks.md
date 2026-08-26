@@ -1,3 +1,4 @@
+<i id="wiki-icon">🕰️</i>
 <p id="wiki-perex">Multiple interactive and alternative clock representations implemented using HTML, JavaScript, and Dart.</p>
 
 ## 🔢 BCD Clocks (`clocks/bcd/` & `clocks/bcd2/`)
