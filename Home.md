@@ -1,3 +1,4 @@
+<i id="wiki-icon">🏠</i>
 <p id="wiki-perex">Collection of time, date, calendar utilities, Easter calculation algorithms, Czech name days, and various unique clock implementations (BCD, binary, verbal, hexcolor, normal).</p>
 
 ## 📋 Table of Contents
