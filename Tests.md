@@ -1,4 +1,5 @@
-# 🧪 Tests Documentation
+<i id="wiki-icon">🧪</i>
+<p id="wiki-perex">Test suite for checking library functions.</p>
 
 The project includes both a robust JUnit test suite for Java classes and equivalent unit tests for JavaScript files located in the `test/` directory, ensuring correctness across date conversions, Easter calculation algorithms, Czech name days lookups, and leap year validation logic.
 
