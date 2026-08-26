@@ -1,6 +1,4 @@
-# 🇨🇿 Czech Name Days
-
-Located in `src/time/namedays/`, this module provides the calendar dataset and lookup utility for Czech name days (*jmeniny*), mapping every day of the year to traditional Czech names or holidays.
+<p id="wiki-perex">Calendar dataset and lookup utility for Czech name days (*jmeniny*), mapping every day of the year to traditional Czech names or holidays.</p>
 
 ## ☕ Java Implementation (`CzechNameDays.java`)
 - `nameDay()`: Returns the name day for the current day.
