@@ -1,6 +1,4 @@
-# ⏰ Clocks Documentation
-
-The project includes multiple interactive and alternative clock representations implemented using HTML, JavaScript, and Dart.
+<p id="wiki-perex">Multiple interactive and alternative clock representations implemented using HTML, JavaScript, and Dart.</p>
 
 ## 🔢 BCD Clocks (`clocks/bcd/` & `clocks/bcd2/`)
 Binary-Coded Decimal (BCD) clocks display decimal digits using binary representation.
